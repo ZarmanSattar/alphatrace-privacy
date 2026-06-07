@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for AlphaTrace — AI Letter Tutor. An offline, privacy-first learning app for children.">
+    <title>Privacy Policy — AlphaTrace</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #00C9A7;
+            --primary-dark: #00A88B;
+            --dark: #0D1B2A;
+            --dark-2: #1B2A3E;
+            --light: #F4F8FB;
+            --text: #1F2D3D;
+            --text-muted: #5A6A7A;
+            --border: #E2EAF0;
+            --white: #FFFFFF;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: var(--text);
+            background: var(--light);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--dark-2) 60%, var(--primary-dark) 140%);
+            color: var(--white);
+            padding: 4rem 1.5rem 5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::after {
+            content: "";
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(0, 201, 167, 0.18) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .header-inner {
+            max-width: 880px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 2rem;
+            font-weight: 600;
+            font-size: 1.05rem;
+            letter-spacing: 0.02em;
+        }
+
+        .brand-mark {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark);
+            font-weight: 800;
+            font-size: 1.2rem;
+            box-shadow: 0 6px 20px rgba(0, 201, 167, 0.35);
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 2.75rem);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+            margin-bottom: 0.75rem;
+        }
+
+        .subtitle {
+            color: rgba(255, 255, 255, 0.78);
+            font-size: 1.05rem;
+            max-width: 580px;
+        }
+
+        .meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+            padding: 0.4rem 0.9rem;
+            background: rgba(0, 201, 167, 0.15);
+            border: 1px solid rgba(0, 201, 167, 0.35);
+            border-radius: 999px;
+            font-size: 0.85rem;
+            color: var(--primary);
+            font-weight: 500;
+        }
+
+        .meta::before {
+            content: "";
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--primary);
+            box-shadow: 0 0 8px var(--primary);
+        }
+
+        main {
+            max-width: 880px;
+            margin: -2.5rem auto 4rem;
+            padding: 0 1.5rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 2.5rem clamp(1.5rem, 4vw, 3rem);
+            box-shadow: 0 20px 50px -20px rgba(13, 27, 42, 0.18), 0 4px 12px -4px rgba(13, 27, 42, 0.06);
+        }
+
+        section {
+            padding: 2rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        section:first-of-type {
+            padding-top: 0;
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 1rem;
+            letter-spacing: -0.01em;
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        h2::before {
+            content: "";
+            width: 4px;
+            height: 22px;
+            background: linear-gradient(180deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: 2px;
+        }
+
+        p {
+            color: var(--text);
+            margin-bottom: 1rem;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            margin: 1rem 0;
+            padding-left: 0;
+            list-style: none;
+        }
+
+        ul li {
+            position: relative;
+            padding: 0.4rem 0 0.4rem 1.75rem;
+            color: var(--text);
+        }
+
+        ul li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0.95rem;
+            width: 8px;
+            height: 8px;
+            background: var(--primary);
+            border-radius: 50%;
+            box-shadow: 0 0 0 3px rgba(0, 201, 167, 0.18);
+        }
+
+        .callout {
+            background: linear-gradient(135deg, rgba(0, 201, 167, 0.08) 0%, rgba(0, 201, 167, 0.02) 100%);
+            border-left: 4px solid var(--primary);
+            padding: 1.25rem 1.5rem;
+            border-radius: 8px;
+            margin: 1.25rem 0;
+            color: var(--dark);
+            font-weight: 500;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.75rem;
+            margin-top: 1.25rem;
+        }
+
+        .contact-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.9rem 1.1rem;
+            background: var(--light);
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .contact-label {
+            font-weight: 600;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .contact-value {
+            font-weight: 500;
+            color: var(--dark);
+            word-break: break-all;
+        }
+
+        .contact-value a {
+            color: var(--primary-dark);
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        .contact-value a:hover {
+            border-bottom-color: var(--primary-dark);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1.5rem 3rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer strong {
+            color: var(--dark);
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 3rem 1.25rem 4rem;
+            }
+
+            main {
+                padding: 0 1rem;
+                margin-top: -2rem;
+            }
+
+            .card {
+                padding: 1.75rem 1.25rem;
+            }
+
+            h2 {
+                font-size: 1.3rem;
+            }
+
+            section {
+                padding: 1.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="brand">
+                <div class="brand-mark">A</div>
+                <span>AlphaTrace — AI Letter Tutor</span>
+            </div>
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">A clear, plain-English explanation of how AlphaTrace handles your privacy. Spoiler: we don't collect anything.</p>
+            <div class="meta">Last updated: June 2026</div>
+        </div>
+    </header>
+
+    <main>
+        <div class="card">
+            <section id="overview">
+                <h2>Overview</h2>
+                <p>This Privacy Policy describes how the <strong>AlphaTrace — AI Letter Tutor</strong> mobile application (package <code>com.zarmansattar.alphatrace</code>) handles information. AlphaTrace is developed by <strong>Zarman Sattar</strong> under <strong>Pixel Technology8</strong>.</p>
+                <div class="callout">AlphaTrace does not collect, store, transmit, or share any personal data. The app works fully offline and runs entirely on your device.</div>
+            </section>
+
+            <section id="information-we-collect">
+                <h2>Information We Collect</h2>
+                <p><strong>We do not collect any personal data.</strong> AlphaTrace does not gather, store, or transmit any information about you or your device. Specifically:</p>
+                <ul>
+                    <li>No personal information (name, email, phone number, address)</li>
+                    <li>No device identifiers or advertising IDs</li>
+                    <li>No usage analytics or telemetry</li>
+                    <li>No location data</li>
+                    <li>No contact lists, photos, or files outside the app</li>
+                    <li>No user accounts, sign-ups, or logins required</li>
+                </ul>
+                <p>Any progress, settings, or content created while using AlphaTrace is stored locally on your device and never leaves it.</p>
+            </section>
+
+            <section id="how-the-app-works">
+                <h2>How The App Works</h2>
+                <p>AlphaTrace is designed to work <strong>fully offline</strong>. The app does not require an internet connection to function and does not communicate with any external servers during normal use.</p>
+                <p>All letter recognition and AI-powered tutoring happens directly on your device using <strong>on-device machine learning</strong> (TensorFlow Lite). Your handwriting, drawings, and learning activity are processed locally and are never uploaded anywhere.</p>
+                <ul>
+                    <li>No internet connection required</li>
+                    <li>No cloud processing — all AI runs on-device</li>
+                    <li>No background data syncing</li>
+                    <li>No remote configuration or content downloads</li>
+                </ul>
+            </section>
+
+            <section id="third-party-services">
+                <h2>Third Party Services</h2>
+                <p>AlphaTrace uses one third-party library: <strong>TensorFlow Lite</strong>, an open-source machine learning framework by Google. TensorFlow Lite runs entirely on your device and does not transmit any data over the network.</p>
+                <p>We do not use any other third-party SDKs. Specifically, AlphaTrace contains:</p>
+                <ul>
+                    <li>No advertising networks or ad SDKs</li>
+                    <li>No analytics platforms (no Google Analytics, Firebase Analytics, etc.)</li>
+                    <li>No crash reporting services</li>
+                    <li>No tracking, attribution, or marketing tools</li>
+                    <li>No social media SDKs</li>
+                </ul>
+            </section>
+
+            <section id="childrens-privacy">
+                <h2>Children's Privacy</h2>
+                <p>AlphaTrace is designed with children in mind as a learning tool. Because the app collects no personal data and operates entirely offline, it is safe for children of all ages to use without parental concern about data privacy.</p>
+                <p>The app complies with the spirit of the Children's Online Privacy Protection Act (COPPA) and the Google Play Families policy by not collecting any information from any user — including children under 13.</p>
+            </section>
+
+            <section id="changes">
+                <h2>Changes To This Policy</h2>
+                <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last updated" date. Because the app does not collect or transmit data, material changes are unlikely, but you are encouraged to review this page periodically.</p>
+                <p>Continued use of AlphaTrace after any changes to this policy constitutes acceptance of those changes.</p>
+            </section>
+
+            <section id="contact">
+                <h2>Contact Us</h2>
+                <p>If you have any questions, concerns, or feedback about this Privacy Policy or the AlphaTrace app, please reach out:</p>
+                <div class="contact-grid">
+                    <div class="contact-row">
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value"><a href="mailto:zarmansattar330@gmail.com">zarmansattar330@gmail.com</a></span>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-label">Developer</span>
+                        <span class="contact-value">Zarman Sattar</span>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-label">Publisher</span>
+                        <span class="contact-value">Pixel Technology8</span>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-label">App Package</span>
+                        <span class="contact-value">com.zarmansattar.alphatrace</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 <strong>Pixel Technology8</strong>. All rights reserved.
+    </footer>
+</body>
+</html>
